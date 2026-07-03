@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-cli-demo"
+version = "0.1.0"
+description = "AI 简历解析 CLI Demo"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "pypdf>=4.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+resume-cli = "resume_cli.cli:main"
+resume-web = "resume_cli.web:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["resume_cli*"]

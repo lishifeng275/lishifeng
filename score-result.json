@@ -1,0 +1,11 @@
+{
+  "overall_score": 73,
+  "skill_score": 78,
+  "experience_score": 73,
+  "education_score": 65,
+  "comment": "mock 模式基于简历与 JD 的关键词重合度生成评分，仅用于本地演示。",
+  "interview_questions": [
+    "请介绍一个你主导过的全栈项目。",
+    "你是否有调用大模型 API 的实际经验？"
+  ]
+}

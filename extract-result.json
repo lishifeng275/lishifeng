@@ -1,0 +1,22 @@
+{
+  "name": "张三",
+  "phone": "19174107642",
+  "email": "Lisf0628@163.com",
+  "city": "未知",
+  "education": [
+    {
+      "school": "未知学校",
+      "major": "未知专业",
+      "degree": "未知学历",
+      "graduation_time": "未知"
+    }
+  ],
+  "skills": [
+    "Python",
+    "Java",
+    "Vue",
+    "Docker",
+    "OpenAI",
+    "SQL"
+  ]
+}
